@@ -804,6 +804,22 @@
     )
     :results (ok)
   )
+  :"jpamb.cases.Randomness.dynamicWidthDraw2!(r'0000000000000000000000000000000000000000000101010')V" (control
+    :coverage (
+      :"jpamb.cases.Randomness.dynamicWidthDraw2:(Ljpamb/utils/Smith;)V" (coverage
+        :reachable (0 1 2 3 4 9 10 11 12 13 14 15 16 17 18 19 20 21 26)
+      )
+    )
+    :results (ok)
+  )
+  :"jpamb.cases.Randomness.dynamicWidthDraw2!(r'1000000000000000000000000000000000000000000101010')V" (control
+    :coverage (
+      :"jpamb.cases.Randomness.dynamicWidthDraw2:(Ljpamb/utils/Smith;)V" (coverage
+        :reachable (0 1 2 3 4 5 6 7 8 12 13 14 15 16 17 18 19 20 21 22)
+      )
+    )
+    :results ("assertion error")
+  )
   :"jpamb.cases.Randomness.dynamicWidthDraw!(r'000000000')V" (control
     :coverage (
       :"jpamb.cases.Randomness.dynamicWidthDraw:(Ljpamb/utils/Smith;)V" (coverage
@@ -2188,6 +2204,14 @@
     :coverage (
       :"jpamb.cases.Randomness.dynamicBranchRead:(Ljpamb/utils/Smith;)V" (coverage
         :reachable (0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 18 19 20 21 22 23 24 25 26 27 28 32 33 34 35 36 37 38 43)
+      )
+    )
+    :results ("assertion error" ok)
+  )
+  :"jpamb.cases.Randomness.dynamicWidthDraw2:(Ljpamb/utils/Smith;)V" (control
+    :coverage (
+      :"jpamb.cases.Randomness.dynamicWidthDraw2:(Ljpamb/utils/Smith;)V" (coverage
+        :reachable (0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 26)
       )
     )
     :results ("assertion error" ok)

@@ -432,4 +432,13 @@ public class Randomness {
         int val = smith.draw(width);
         assert val != 42;
     }
+
+    @Case("(r'0000000000000000000000000000000000000000000101010') -> ok")
+    @Case("(r'1000000000000000000000000000000000000000000101010') -> assertion error")
+    public static void dynamicWidthDraw2(Smith smith) {
+        boolean isWide = smith.draw();
+        int val = isWide ? smith.draw(16) : smith.draw(8);
+        int val2 = smith.draw(32);
+        assert val2 != 42;
+    }
 }
